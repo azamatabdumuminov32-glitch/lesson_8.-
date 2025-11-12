@@ -1,0 +1,31 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print(f"{name}, you are an adult!")
+else:
+    print(f"{name}, you are still young!")
+
+fruits = ["apple", "banana", "cherry", "peach"]
+print("\nMy favorite fruits:")
+for fruit in fruits:
+    print("-", fruit)
+
+def square(num):
+    return num ** 2
+
+number = int(input("\nEnter a number: "))
+print(f"The square of {number} is {square(number)}")
+
+student = {
+    "name": name,
+    "age": age,
+    "course": 2,
+    "direction": "Backend"
+}
+
+print("\nStudent information:")
+for key, value in student.items():
+    print(f"{key.title()}: {value}")
+
+print("\nProgram finished successfully. Thank you!")
